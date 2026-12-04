@@ -1,5 +1,5 @@
 /* EvalNutri PWA: solo archivos estáticos, sin datos clínicos. */
-const CACHE_NAME = 'evalnutri-static-v1';
+const CACHE_NAME = 'evalnutri-static-v2';
 const BASE = new URL('./', self.registration.scope);
 const FILES = ['', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'].map(f => new URL(f, BASE).href);
 self.addEventListener('install', event => {
